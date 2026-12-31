@@ -35,8 +35,8 @@ This project demonstrates the practical use of:
 
 Project Files
 
-- "result_calculator.c" – Complete C source code.
-- "Final_C_Code_Student_Result.pdf" – PDF documentation containing the program code.
+- "Student_Result_Calculator_Final.c" – Complete C source code.
+- "Student_Result_Calculator_Final.pdf" – PDF documentation containing the program code.
 
 About the Developer
 
